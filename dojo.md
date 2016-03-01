@@ -1,4 +1,4 @@
 Welcome to the dojo_rules wiki!
 ***
 
-[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)]
+![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)
